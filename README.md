@@ -1,14 +1,14 @@
-# ICA0021 — <SinuNimi> / <UniID>
+# ICA0021 — Anton Belosapkin / abelos
 
 
 **Aine:** ICA0021 Skriptimiskeeled
-**Projekt:** P1 / PS1 / B1
-**Repository:** ICA0021-Skriptimiskeeled/ICA0021-<UniID>-P1
+**Projekt:** PS1
+**Repository:** ICA0021-Skriptimiskeeled/ICA0021-abelos-PS1
 
 
 ## Kiirjuhend
 
 
 ```bash
-git clone https://github.com/ICA0021-Skriptimiskeeled/ICA0021-<UniID>-P1.git
-cd ICA0021-<UniID>-P1
+git clone https://github.com/ICA0021-Skriptimiskeeled/ICA0021-abelos-PS1.git
+cd ICA0021-abelos-PS1
