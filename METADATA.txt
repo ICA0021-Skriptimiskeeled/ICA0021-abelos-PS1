@@ -1,13 +1,13 @@
 ### METADATA.txt (kohustuslik mall — tudeng täidab)
 ```text
 # METADATA — kohustuslik
-Author: Anton Belosapkin
-StudentID: abelos
-Email: abelos@taltech.ee
-Assignment: PS1
+Author: Markus Anton
+StudentID: maanth
+Email: maanth@taltech.ee
+Assignment: PS4
 RepoCommit: <commit-hash, mida esitamisel kasutati>
-Version: 0.2
-AI_assistance: jah
-AI_model: GitHub Copilot – genereeris mõned testid (LocalAdminAudit.Tests.ps1)
-Created: 2026-04-24
+Version: 0.3
+AI_assistance: ei
+AI_model: N/A
+Created: 2026-05-17
 HowToRun: .\LocalAdminAudit.ps1 -AllowedListPath .\allowed.txt -DryRun

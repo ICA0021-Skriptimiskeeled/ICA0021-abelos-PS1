@@ -10,3 +10,7 @@
 - Uuendatud METADATA.txt: versioon 0.2, HowToRun
 - Lisatud Write-AuditReport hеlpеr-funktsioon (pipeline mock-sõbralikkuseks)
 - Lisatud tests/LocalAdminAudit.Tests.ps1: 55 Pester 5 testi – kõik läbivad
+
+## 0.3 - 2026-05-17
+- Bugfixid #1 ja #6
+- CONTRIBUTING.md täiendused
