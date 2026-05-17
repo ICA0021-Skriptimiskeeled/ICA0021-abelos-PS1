@@ -50,6 +50,11 @@ param (
     [switch]$DryRun
 )
 
+# Handle localhost IP as local PC, not remote PC
+if ($ComputerName -ieq "localhost" -or $ComputerName -eq "127.0.0.1") {
+    $ComputerName = $env:COMPUTERNAME
+}
+
 # Värvid konsoolis
 function Write-Status {
     param([string]$Message, [string]$Color = "White")
